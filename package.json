@@ -1,8 +1,8 @@
 {
-  "name": "dsh-auto-session-groups",
-  "version": "0.9.0",
-  "private": false,
-  "description": "DSH 插件：用可编辑的提示词让模型把会话归档成「一级目录/二级标签/标题」，配合 dsh-better-workspace 呈现工作区内部的嵌套会话分组；带跨工作区/词库/振荡三重守卫与强制整理。",
+  "name": "@local/dsh-auto-session-groups",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI 按工作区设计语义抽屉并读取会话内容逐条归类，支持一键整理、预演、撤销和手动分类保护。",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -17,9 +17,12 @@
     "cordis.patch.yml",
     "client.js",
     "locale/*.json",
-    "README.md",
-    "LICENSE"
+    "README.md"
   ],
+  "scripts": {
+    "test": "node --test test/*.mjs",
+    "check": "node --check lib/index.js && node --check client.js"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
@@ -33,27 +36,7 @@
     }
   },
   "engines": {
-    "node": ">=22"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Myer921/dsh-auto-session-groups.git"
-  },
-  "homepage": "https://github.com/Myer921/dsh-auto-session-groups",
-  "bugs": {
-    "url": "https://github.com/Myer921/dsh-auto-session-groups/issues"
-  },
-  "keywords": [
-    "dsh",
-    "deepseek-harness",
-    "dsh-plugin",
-    "session",
-    "grouping",
-    "archive",
-    "llm"
-  ],
-  "license": "MIT",
-  "scripts": {
-    "test": "node test/smoke.mjs"
+    "node": ">=22",
+    "dsh": ">=0.2.3-alpha.2"
   }
 }
