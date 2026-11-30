@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-auto-session-groups",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "AI 按工作区设计语义抽屉并读取会话内容逐条归类，支持一键整理、预演、撤销和手动分类保护。",
   "type": "module",

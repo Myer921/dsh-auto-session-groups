@@ -35,7 +35,7 @@
 
 ## HTTP
 
-所有接口仅允许 loopback 和同源请求，请求体上限 1 MiB。
+所有接口复用 DSH `connection.isTrustedRequest()` 的可信 Host、同源 Origin 与 Fetch Metadata 校验；局域网或自定义域名需由 DSH 启动参数 `--trusted-host` 声明。请求体上限 1 MiB。
 
 - `GET /dsh-auto-session-groups/api/state`
 - `POST /dsh-auto-session-groups/api/config`
